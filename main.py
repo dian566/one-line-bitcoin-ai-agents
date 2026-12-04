@@ -2,15 +2,15 @@
 """One Line on Next Week: Bitcoin and AI Agents — writes the entry to entry.txt.
 
 The prediction: Bitcoin dips below $50,000 next week, AI agents buy the
-whole dip while humans are still typing their panic in the group chat, and
-by Friday the bots own more Bitcoin than the people who programmed them.
+whole dip while humans type their panic in the group chat, and by Friday
+the bots own more Bitcoin than the people who programmed them.
 Specific price call, agents acting faster than humans, deadpan twist at the
 end — one sentence, no hedging.
 """
 
 import os
 
-ENTRY = "Next week Bitcoin drops below $50,000, AI agents buy the whole dip while humans are still typing their panic in the group chat, and by Friday the bots own more Bitcoin than the people who programmed them."
+ENTRY = "Next week Bitcoin drops below $50,000, AI agents buy the whole dip while humans type their panic in the group chat, and by Friday the bots own more Bitcoin than the people who programmed them."
 
 
 def main() -> None:

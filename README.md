@@ -8,9 +8,9 @@ One punchy sentence predicting what Bitcoin and AI agents do next week, written 
 
 ## The entry
 
-> Next week Bitcoin drops below $50,000, AI agents buy the whole dip while humans are still typing their panic in the group chat, and by Friday the bots own more Bitcoin than the people who programmed them.
+> Next week Bitcoin drops below $50,000, AI agents buy the whole dip while humans type their panic in the group chat, and by Friday the bots own more Bitcoin than the people who programmed them.
 
-Bitcoin just fell to about $52,500, so a sub-$50,000 dip next week is a live, specific call — not vague mood. The agents buy the whole dip while humans are still typing their panic, and the deadpan twist lands at the end: by Friday the bots own more Bitcoin than the people who programmed them. One sentence, 204 characters.
+Bitcoin just fell to about $52,500, so a sub-$50,000 dip next week is a live, specific call — not vague mood. The agents buy the whole dip while humans type their panic, and the deadpan twist lands at the end: by Friday the bots own more Bitcoin than the people who programmed them. One sentence, 192 characters.
 
 ## How it works
 
